@@ -1,0 +1,704 @@
+{
+  "messages": [
+    {
+      "message_id": "f62feb77",
+      "sender": "Pengguna",
+      "content": "hai saynag",
+      "timestamp": "2026-01-18T01:30:07.779439",
+      "contains_forbidden": false,
+      "detected_words": [],
+      "alternatives": []
+    },
+    {
+      "message_id": "425d7f69",
+      "sender": "SISTEM",
+      "content": "Terima kasih telah menjaga percakapan tetap sopan.",
+      "timestamp": "2026-01-18T01:30:08.783046",
+      "contains_forbidden": false,
+      "detected_words": [],
+      "alternatives": []
+    },
+    {
+      "message_id": "e55c49a2",
+      "sender": "Pengguna",
+      "content": "ahhhh kamu",
+      "timestamp": "2026-01-18T01:30:16.839647",
+      "contains_forbidden": false,
+      "detected_words": [],
+      "alternatives": []
+    },
+    {
+      "message_id": "6bc1e7f0",
+      "sender": "SISTEM",
+      "content": "Pesan Anda akan diproses.",
+      "timestamp": "2026-01-18T01:30:17.841962",
+      "contains_forbidden": false,
+      "detected_words": [],
+      "alternatives": []
+    },
+    {
+      "message_id": "e9063741",
+      "sender": "Pengguna",
+      "content": "hai anak anjing",
+      "timestamp": "2026-01-18T01:30:27.794486",
+      "contains_forbidden": true,
+      "detected_words": [
+        "anjing"
+      ],
+      "alternatives": [
+        {
+          "id": 1,
+          "solution": "hai anak teman berkaki empat",
+          "rating": 10.0,
+          "explanation": "Pesan telah direstrukturisasi untuk menyampaikan maksud yang sama dengan cara yang lebih baik.",
+          "length_diff": 13
+        },
+        {
+          "id": 2,
+          "solution": "hai anak hewan peliharaan",
+          "rating": 10.0,
+          "explanation": "Pesan telah direstrukturisasi untuk menyampaikan maksud yang sama dengan cara yang lebih baik.",
+          "length_diff": 10
+        },
+        {
+          "id": 3,
+          "solution": "hai anak sahabat manusia",
+          "rating": 10.0,
+          "explanation": "Pesan telah direstrukturisasi untuk menyampaikan maksud yang sama dengan cara yang lebih baik.",
+          "length_diff": 9
+        },
+        {
+          "id": 4,
+          "solution": "hai anak binatang setia",
+          "rating": 10.0,
+          "explanation": "Pesan telah direstrukturisasi untuk menyampaikan maksud yang sama dengan cara yang lebih baik.",
+          "length_diff": 8
+        },
+        {
+          "id": 5,
+          "solution": "hai anak makhluk lucu",
+          "rating": 10.0,
+          "explanation": "Pesan telah direstrukturisasi untuk menyampaikan maksud yang sama dengan cara yang lebih baik.",
+          "length_diff": 6
+        },
+        {
+          "id": 6,
+          "solution": "hai anak",
+          "rating": 10.0,
+          "explanation": "Pesan telah direstrukturisasi untuk menyampaikan maksud yang sama dengan cara yang lebih baik.",
+          "length_diff": 7
+        },
+        {
+          "id": 7,
+          "solution": "Saya merasa bahwa hai anak",
+          "rating": 10.0,
+          "explanation": "Pesan telah direstrukturisasi untuk menyampaikan maksud yang sama dengan cara yang lebih baik.",
+          "length_diff": 11
+        },
+        {
+          "id": 8,
+          "solution": "Menurut pendapat saya, hai anak",
+          "rating": 10.0,
+          "explanation": "Pesan telah direstrukturisasi untuk menyampaikan maksud yang sama dengan cara yang lebih baik.",
+          "length_diff": 16
+        },
+        {
+          "id": 9,
+          "solution": "Dari sudut pandang saya, hai anak",
+          "rating": 10.0,
+          "explanation": "Pesan telah direstrukturisasi untuk menyampaikan maksud yang sama dengan cara yang lebih baik.",
+          "length_diff": 18
+        },
+        {
+          "id": 10,
+          "solution": "Jika boleh saya katakan, hai anak",
+          "rating": 10.0,
+          "explanation": "Pesan telah direstrukturisasi untuk menyampaikan maksud yang sama dengan cara yang lebih baik.",
+          "length_diff": 18
+        }
+      ]
+    }
+  ],
+  "statistics": {
+    "total_messages": 5,
+    "total_forbidden_detected": 1,
+    "total_warnings": 1,
+    "total_detection_time_ms": 2.0165443420410156,
+    "users": {
+      "Pengguna": {
+        "message_count": 5,
+        "forbidden_count": 2,
+        "warning_count": 2
+      },
+      "SISTEM": {
+        "message_count": 3,
+        "forbidden_count": 0,
+        "warning_count": 0
+      }
+    },
+    "start_time": "2026-01-18T01:29:21.561988"
+  },
+  "users": [
+    "Pengguna",
+    "SISTEM"
+  ],
+  "word_manager": {
+    "forbidden_words": {
+      "ringan": [
+        "bodoh",
+        "goblok",
+        "tolol",
+        "idiot",
+        "bego",
+        "dungu",
+        "otak udang",
+        "kampungan",
+        "kolot",
+        "kuno",
+        "keterlaluan",
+        "sinting",
+        "gila",
+        "edan",
+        "stress",
+        "gembel",
+        "miskin",
+        "melarat",
+        "kere"
+      ],
+      "sedang": [
+        "anjing",
+        "bangsat",
+        "bajingan",
+        "kampret",
+        "brengsek",
+        "bedebah",
+        "bangsat",
+        "kontol",
+        "memek",
+        "ngentot",
+        "jancok",
+        "jembut",
+        "pepek",
+        "pantek",
+        "asu",
+        "bajul",
+        "kirik",
+        "pelacur",
+        "lonte",
+        "bajingan",
+        "cukong",
+        "preman",
+        "penipu",
+        "koruptor"
+      ],
+      "berat": [
+        "kontol",
+        "memek",
+        "ngentot",
+        "jancok",
+        "pepek",
+        "pantek",
+        "colmek",
+        "bacot",
+        "bacok",
+        "bangsat",
+        "titit",
+        "toket",
+        "goban",
+        "jaban",
+        "kampang",
+        "tempek",
+        "tempik",
+        "kolontong"
+      ],
+      "ras": [
+        "cina",
+        "jawa",
+        "sunda",
+        "batak",
+        "madura",
+        "bugis",
+        "melayu",
+        "papua",
+        "ambon",
+        "minang",
+        "bali",
+        "dayak",
+        "toraja"
+      ],
+      "agama": [
+        "kafir",
+        "murtad",
+        "kristen",
+        "islam",
+        "hindu",
+        "buddha",
+        "konghucu",
+        "yahudi",
+        "nasrani",
+        "muslim",
+        "hindu",
+        "budha"
+      ]
+    },
+    "word_stats": {
+      "jaban": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "berat",
+        "suggested_replacements": []
+      },
+      "otak udang": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "pelacur": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "bacok": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "berat",
+        "suggested_replacements": []
+      },
+      "kristen": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "agama",
+        "suggested_replacements": []
+      },
+      "goban": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "berat",
+        "suggested_replacements": []
+      },
+      "keterlaluan": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "kere": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "kampungan": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "pantek": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "ngentot": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "preman": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "gembel": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "jancok": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "kampang": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "berat",
+        "suggested_replacements": []
+      },
+      "bedebah": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "hindu": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "agama",
+        "suggested_replacements": []
+      },
+      "bacot": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "berat",
+        "suggested_replacements": []
+      },
+      "budha": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "agama",
+        "suggested_replacements": []
+      },
+      "tolol": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "kampret": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "colmek": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "berat",
+        "suggested_replacements": []
+      },
+      "jembut": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "melarat": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "tempek": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "berat",
+        "suggested_replacements": []
+      },
+      "buddha": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "agama",
+        "suggested_replacements": []
+      },
+      "gila": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "bajingan": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "lonte": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "minang": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "dayak": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "murtad": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "agama",
+        "suggested_replacements": []
+      },
+      "edan": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "asu": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "sinting": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "tempik": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "berat",
+        "suggested_replacements": []
+      },
+      "bangsat": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "batak": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "bodoh": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "idiot": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "kolontong": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "berat",
+        "suggested_replacements": []
+      },
+      "dungu": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "kolot": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "koruptor": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "toket": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "berat",
+        "suggested_replacements": []
+      },
+      "ambon": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "memek": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "bego": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "pepek": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "sunda": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "kontol": {
+        "detected_count": 1,
+        "last_detected": "2026-01-18T01:29:41.640257",
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "cukong": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "yahudi": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "agama",
+        "suggested_replacements": []
+      },
+      "kuno": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "muslim": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "agama",
+        "suggested_replacements": []
+      },
+      "jawa": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "toraja": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "anjing": {
+        "detected_count": 1,
+        "last_detected": "2026-01-18T01:30:27.794643",
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "goblok": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "penipu": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "cina": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "kafir": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "agama",
+        "suggested_replacements": []
+      },
+      "madura": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "bugis": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "konghucu": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "agama",
+        "suggested_replacements": []
+      },
+      "nasrani": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "agama",
+        "suggested_replacements": []
+      },
+      "stress": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      },
+      "islam": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "agama",
+        "suggested_replacements": []
+      },
+      "brengsek": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "titit": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "berat",
+        "suggested_replacements": []
+      },
+      "bajul": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "papua": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "bali": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "kirik": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "sedang",
+        "suggested_replacements": []
+      },
+      "melayu": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ras",
+        "suggested_replacements": []
+      },
+      "miskin": {
+        "detected_count": 0,
+        "last_detected": null,
+        "category": "ringan",
+        "suggested_replacements": []
+      }
+    }
+  },
+  "saved_at": "2026-01-18T01:31:07.147195"
+}

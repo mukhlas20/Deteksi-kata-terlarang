@@ -1,0 +1,24 @@
+{
+  "total_analyzed": 7,
+  "messages_with_forbidden": 1,
+  "total_occurrences": 1,
+  "detection_performance": {
+    "total_time_ms": 7.518291473388672,
+    "avg_time_per_message": 0.0
+  },
+  "user_activity": {
+    "Pengguna": {
+      "total_messages": 4,
+      "messages_with_forbidden": 1,
+      "percentage": 25.0
+    },
+    "SISTEM": {
+      "total_messages": 3,
+      "messages_with_forbidden": 0,
+      "percentage": 0.0
+    }
+  },
+  "word_frequency": {
+    "goblok": 1
+  }
+}
